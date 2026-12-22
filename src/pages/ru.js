@@ -162,7 +162,7 @@ export default function HomeRu() {
             {/* Left side - Text Content */}
             <div className="text-center md:text-left">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-4 leading-tight">
-                Ara Miqayelyan
+                Ара Микаелян
               </h1>
               <p className="text-xl md:text-2xl text-primary-600 dark:text-primary-400 mb-4 font-medium">
                 Психолог / Психотерапевт
@@ -182,7 +182,7 @@ export default function HomeRu() {
                 программ по психообразованию.
                 <br />
                 <br />
-                Tакже являюсь фасилитатором ретритных групп, создавая
+                Также являюсь фасилитатором ретритных групп, создавая
                 безопасную, конфиденциальную и поддерживающую среду, в которой
                 участники получают возможность углубить связь со своими
                 внутренними процессами и восстановить внутренние ресурсы.
@@ -1010,8 +1010,8 @@ export default function HomeRu() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-green-600 hover:text-green-700 dark:text-green-500 dark:hover:text-green-400 transition-colors"
-                          aria-label="Contact via WhatsApp"
-                          title="Message on WhatsApp"
+                          aria-label="Связаться в WhatsApp"
+                          title="Написать в WhatsApp"
                         >
                           <svg
                             className="w-6 h-6"
@@ -1162,7 +1162,7 @@ export default function HomeRu() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <p className="text-gray-400 mb-2">
-                © {new Date().getFullYear()} Ara Miqayelyan. Все права защищены.
+                © {new Date().getFullYear()} Ара Микаелян. Все права защищены.
               </p>
               <p className="text-sm text-gray-500">
                 Профессиональные психологические услуги в Ереване, Армения

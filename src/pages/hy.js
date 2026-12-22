@@ -298,7 +298,7 @@ export default function HomeHy() {
                   <button
                     onClick={() => setIsVideoOpen(false)}
                     className="absolute top-4 right-4 z-10 bg-black/50 hover:bg-black/70 text-white rounded-full p-2 transition-colors"
-                    aria-label="Close video"
+                    aria-label="Փակել տեսանյութը"
                   >
                     <svg
                       className="w-6 h-6"
@@ -1033,8 +1033,8 @@ export default function HomeHy() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-green-600 hover:text-green-700 dark:text-green-500 dark:hover:text-green-400 transition-colors"
-                          aria-label="Contact via WhatsApp"
-                          title="Message on WhatsApp"
+                          aria-label="Կապվել WhatsApp-ով"
+                          title="Գրել WhatsApp-ում"
                         >
                           <svg
                             className="w-6 h-6"
